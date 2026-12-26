@@ -1,0 +1,33 @@
+{
+  "title": "Siklus Air",
+  "subtitle": "Perjalanan air dari laut ke langit, lalu kembali ke bumi.",
+  "sections": [
+    {
+      "heading": "Penguapan",
+      "body": "Matahari memanaskan air di laut, danau, dan sungai. Air berubah menjadi uap yang naik ke udara.",
+      "visual": "a smiling yellow clay sun warming a wavy blue clay ocean with tiny rising white steam curls"
+    },
+    {
+      "heading": "Pengembunan",
+      "body": "Uap air naik lalu mendingin. Uap berubah menjadi titik air kecil yang berkumpul membentuk awan.",
+      "visual": "a fluffy white and pale blue clay cloud with tiny round water droplets forming inside it"
+    },
+    {
+      "heading": "Hujan",
+      "body": "Awan yang semakin berat melepaskan air. Air turun ke bumi sebagai hujan, salju, atau es.",
+      "visual": "a plump pastel clay cloud dropping large blue teardrop-shaped clay raindrops"
+    },
+    {
+      "heading": "Aliran Air",
+      "body": "Air hujan mengalir di permukaan tanah menuju sungai, danau, dan akhirnya kembali ke laut.",
+      "visual": "a winding turquoise clay river flowing between soft green clay hills toward a small blue lake"
+    },
+    {
+      "heading": "Air Tanah",
+      "body": "Sebagian air meresap ke dalam tanah. Akar tumbuhan menyerapnya dan menyimpannya untuk kehidupan.",
+      "visual": "a cutaway clay block of brown soil with roots, a small green sprout, and a glowing blue underground water pool"
+    }
+  ],
+  "footer": "Claymaker • Infografis pendidikan dalam bahasa Indonesia",
+  "header_visual": "a cheerful clay diorama of the water cycle with a bright sun, fluffy cloud, blue raindrops, green mountain, winding river and ocean arranged in a circle"
+}

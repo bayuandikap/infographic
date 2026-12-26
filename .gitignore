@@ -1,0 +1,24 @@
+# Local environment
+.venv/
+.browser-libs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets (never commit API keys)
+.env
+.env.*
+*.secret
+secrets.json
+
+# Generated output
+output/
+art_cache/
+weights/
+.wrangler/
+*.log
+site/SITE_ID.txt
+
+# Local copies of model caches
+.cache/

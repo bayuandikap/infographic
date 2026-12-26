@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claymaker — Turn a topic into a clay-style infographic</title>
+  <meta name="description" content="Claymaker turns a topic into a clay-style infographic PNG on a free Google Colab T4. Gemini free tier, Z-Image-Turbo, HTML/CSS, and Playwright. Total cost: $0.">
+  <meta property="og:title" content="Claymaker — Clay-style infographics for $0">
+  <meta property="og:description" content="Type a topic in Colab. Get a claymation-style infographic PNG rendered by code.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/sample_1080x1350.png">
+  <meta name="theme-color" content="#fff4e6">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="Claymaker home">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span>Claymaker</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#how">How it works</a>
+        <a href="#sample">Sample</a>
+        <a href="#stack">Zero-cost stack</a>
+        <a href="#start">Quick start</a>
+        <a class="nav-cta" href="https://github.com/bayuandikap/infographic" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="eyebrow-dot"></span>Clay infographics for $0</span>
+          <h1>Turn any topic into a <span class="clay-word">clay-style</span> infographic.</h1>
+          <p class="lead">Type a topic in a Colab notebook. Claymaker writes the content, builds handmade clay art, and lays out every word with code. The result is a ready-to-post PNG.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://colab.research.google.com/github/bayuandikap/infographic/blob/main/claymaker.ipynb" target="_blank" rel="noopener">
+              Open in Colab
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/bayuandikap/infographic" target="_blank" rel="noopener">View the code</a>
+          </div>
+          <div class="hero-meta" aria-label="Pipeline summary">
+            <span class="chip"><i></i>Gemini free tier</span>
+            <span class="chip"><i></i>Z-Image-Turbo</span>
+            <span class="chip"><i></i>Colab T4</span>
+            <span class="chip"><i></i>Playwright PNG</span>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Claymaker sample infographic">
+          <span class="art-blob b1" aria-hidden="true"></span>
+          <span class="art-blob b2" aria-hidden="true"></span>
+          <span class="art-blob b3" aria-hidden="true"></span>
+          <figure class="hero-card">
+            <img src="assets/sample_1080x1350.png" width="1080" height="1350" alt="Claymaker sample infographic about Siklus Air, rendered in a pastel clay style.">
+            <figcaption class="hero-card-tag"><i></i>Mock-mode sample</figcaption>
+            <span class="hero-card-size">1080 × 1350</span>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="how">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-kicker">One topic, three steps</p>
+          <h2>Text stays sharp. Art gets messy, in a good way.</h2>
+          <p>Every word is rendered by HTML and CSS. The image model only paints clay objects, so titles and body text never turn into garble.</p>
+        </div>
+        <div class="steps">
+          <article class="step reveal">
+            <span class="step-num" aria-hidden="true">1</span>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 5.5h14v10.2H9.6L5 19.3V5.5Z" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/><path d="M9 9.4h6M9 12.4h4.2" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Content</h3>
+            <p>Gemini writes a title, subtitle, 3–6 short sections, and a footer in Indonesian or another language. Pydantic checks every field.</p>
+            <span class="fine">Max 20 words per section body</span>
+          </article>
+          <article class="step reveal">
+            <span class="step-num" aria-hidden="true">2</span>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 4.2c3.8 0 6.8 2.5 6.8 6 0 2.3-1.2 4.4-3.1 5.7-.6.4-.9 1-.9 1.7v.7H9.2v-.7c0-.7-.3-1.3-.9-1.7-1.9-1.3-3.1-3.4-3.1-5.7 0-3.5 3-6 6.8-6Z" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/><path d="M9.6 20.6h4.8M9.5 9.2c1.7-1.1 3.4-1.1 5 0" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Clay art</h3>
+            <p>Z-Image-Turbo paints one clay object per section plus a header diorama. A shared style suffix and fixed seed keep the set cohesive.</p>
+            <span class="fine">No text in images · 4-bit NF4 on T4</span>
+          </article>
+          <article class="step reveal">
+            <span class="step-num" aria-hidden="true">3</span>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="7" height="7" rx="2" stroke="currentColor" stroke-width="2.1"/><rect x="13" y="4" width="7" height="7" rx="2" stroke="currentColor" stroke-width="2.1"/><rect x="4" y="13" width="7" height="7" rx="2" stroke="currentColor" stroke-width="2.1"/><rect x="13" y="13" width="7" height="7" rx="2" stroke="currentColor" stroke-width="2.1"/></svg>
+            </div>
+            <h3>Layout</h3>
+            <p>Backgrounds are removed with rembg. HTML/CSS makes clay-look cards with rounded fonts and soft shadows. Playwright saves the PNG.</p>
+            <span class="fine">1080 × 1350 or 1080 × 1920</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="sample">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-kicker">Two sizes, one pipeline</p>
+          <h2>See the layout at feed and story sizes.</h2>
+          <p>The pages below are real Claymaker output from mock mode. In Colab, the same cards receive clay cutouts from Z-Image-Turbo. The text layout does not change.</p>
+        </div>
+        <div class="gallery">
+          <figure class="shot reveal">
+            <img src="assets/sample_1080x1920.png" width="1080" height="1920" loading="lazy" alt="Tall 1080 by 1920 Claymaker mock-mode sample about Siklus Air.">
+          </figure>
+          <div class="gallery-side">
+            <div class="gallery-note reveal">
+              <h3>What you are looking at</h3>
+              <p>This is the <strong>mock-mode</strong> preview, built with Pillow placeholder art. It shows the exact typography, cards, shadows, and spacing used in the final PNG.</p>
+              <p>On a free Colab T4, Claymaker swaps the placeholders for real 768 × 768 Z-Image-Turbo clay objects, removes each plain background with rembg, and caches the cutouts.</p>
+              <div class="pill-row">
+                <span class="tag mint">Baloo 2 + Nunito</span>
+                <span class="tag sky">Self-contained HTML</span>
+                <span class="tag pink">Auto-fit text</span>
+                <span class="tag">RemBg cutouts</span>
+              </div>
+            </div>
+            <div class="gallery-note reveal">
+              <h3>Why it fits a T4</h3>
+              <p>Z-Image-Turbo runs in 4-bit NF4 with float32 compute on the T4. Plain float16 can produce black images on Turing, so output is checked and fallback is automatic.</p>
+              <p>FLUX.2 klein 4B is the backup model if Z-Image still fails.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="stack">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-kicker">Checked against current docs</p>
+          <h2>A $0 stack that respects the free tier.</h2>
+          <p>No billing account. No paid GCP resources. No web UI or tunnel on Colab. Everything runs from notebook cells during a normal interactive session.</p>
+        </div>
+        <div class="stack-grid">
+          <div class="fact reveal">
+            <strong>Gemini 3.8 Flash</strong>
+            <span>Free-tier text model. Uses the current Interactions API with a Pydantic JSON schema. Content stays in Indonesian by default.</span>
+            <span class="price">$0</span>
+          </div>
+          <div class="fact reveal">
+            <strong>Z-Image-Turbo</strong>
+            <span>Apache 2.0, 6B parameters, 8 steps. Fits 16 GB VRAM as a 4-bit NF4 build. Safe float32 compute on the free T4.</span>
+            <span class="price">$0</span>
+          </div>
+          <div class="fact reveal">
+            <strong>FLUX.2 klein 4B</strong>
+            <span>Apache 2.0 fallback with 4 steps. Used only if Z-Image returns black images or runs out of memory.</span>
+            <span class="price">$0</span>
+          </div>
+          <div class="fact reveal">
+            <strong>Colab free T4</strong>
+            <span>16 GB VRAM. Notebook cells and forms only: no SSH, no tunnels, no Gradio or Streamlit. Free GPU access is not guaranteed.</span>
+            <span class="price">$0</span>
+          </div>
+          <div class="fact reveal">
+            <strong>Playwright + Chromium</strong>
+            <span>Renders all text and cards from HTML/CSS. Noto or system fonts are not needed because Baloo 2 and Nunito are bundled.</span>
+            <span class="price">$0</span>
+          </div>
+          <div class="fact reveal">
+            <strong>GitHub + Sites</strong>
+            <span>Code lives in a public repo. The notebook clones it, and this project page is a static site with no server cost.</span>
+            <span class="price">$0</span>
+          </div>
+        </div>
+        <div class="callout reveal">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.6 4.8 6.6v5.2c0 4.3 3 7.6 7.2 8.6 4.2-1 7.2-4.3 7.2-8.6V6.6L12 3.6Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m8.8 11.9 2.2 2.2 4.3-4.5" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div><strong>Secrets stay out of the repo.</strong> The Gemini key lives in Colab Secrets. Tokens are never written to tracked files. Generated images are cached, so changing a title or layout never reruns the GPU.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="start">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-kicker">Run it yourself</p>
+          <h2>From zero to PNG in a few clicks.</h2>
+          <p>Use the public GitHub repo for the one-click Colab link. For a private repo, add a read-only <code>GH_TOKEN</code> secret and open the notebook another way.</p>
+        </div>
+        <div class="quick-grid">
+          <div class="code-card reveal">
+            <div class="code-head"><span><i></i>In Colab (free T4)</span></div>
+<pre><span class="c"># 1. Add GEMINI_API_KEY in Colab Secrets</span>
+<span class="c"># 2. Runtime → Change runtime type → T4 GPU</span>
+<span class="c"># 3. Runtime → Run all</span>
+
+TOPIC       = <span class="s">"Siklus Air"</span>
+LANGUAGE    = <span class="s">"Indonesian"</span>
+SIZE        = <span class="s">"1080x1350"</span>
+USE_GEMINI  = <span class="k">True</span>
+MOCK        = <span class="k">False</span>
+SEED        = <span class="f">42</span>
+
+<span class="c"># No API key? CONTENT_JSON = "examples/siklus_air.json"</span>
+<span class="c"># No GPU?      MOCK = True</span></pre>
+          </div>
+          <div class="code-card reveal">
+            <div class="code-head"><span><i></i>Local mock test (no model download)</span></div>
+<pre><span class="f">git</span> clone https://github.com/bayuandikap/infographic.git
+<span class="k">cd</span> infographic
+python3 -m venv .venv &amp;&amp; <span class="k">source</span> .venv/bin/activate
+
+pip install -q pydantic jinja2 pillow playwright google-genai
+python -m playwright install chromium
+python -m playwright install-deps chromium
+
+python cli.py --mock --topic <span class="s">"Siklus Air"</span> \
+  --size <span class="s">1080x1350</span> --out output/mock.png</pre>
+          </div>
+        </div>
+        <p class="quick-note reveal">Full steps for GitHub push, the Gemini key, Drive weight cache, JSON input, OOM fixes, and Colab rules are in the <a href="https://github.com/bayuandikap/infographic/blob/main/README.md" target="_blank" rel="noopener">README</a>.</p>
+      </div>
+    </section>
+
+    <section class="block" id="cta" style="padding-top: 8px;">
+      <div class="wrap">
+        <div class="cta reveal">
+          <div>
+            <h2>Ready to make your first clay poster?</h2>
+            <p>Open the notebook, add your free Gemini key, and press Run all. The default topic is <strong>Siklus Air</strong>.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="https://colab.research.google.com/github/bayuandikap/infographic/blob/main/claymaker.ipynb" target="_blank" rel="noopener">Open in Colab</a>
+            <a class="btn btn-secondary" href="https://github.com/bayuandikap/infographic" target="_blank" rel="noopener">Browse the repo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Claymaker · Built for the free tier · Docs checked 26 Dec 2026</span>
+      <div class="footer-links">
+        <a href="https://github.com/bayuandikap/infographic" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/bayuandikap/infographic/blob/main/README.md" target="_blank" rel="noopener">README</a>
+        <a href="https://github.com/bayuandikap/infographic/blob/main/LICENSE" target="_blank" rel="noopener">MIT licence</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

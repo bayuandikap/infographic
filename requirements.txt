@@ -1,0 +1,19 @@
+# Claymaker requirements. In Colab, PyTorch is already installed with CUDA.
+# For the local mock mode, you do not need the GPU packages. See README.md.
+
+# Content and layout (also needed for --mock)
+pydantic>=2.8,<3
+google-genai>=3.0
+jinja2>=3.1,<4
+pillow>=10
+playwright>=1.50
+
+# Real image generation (Colab GPU only)
+# Z-Image support is in diffusers 0.43+; FLUX.2 klein support is included there too.
+diffusers>=0.43.0
+transformers>=5.0
+accelerate>=1.0
+bitsandbytes>=0.45
+safetensors>=0.4
+huggingface_hub>=0.34
+rembg[cpu]>=2.0.60

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="34" r="28" fill="#c9624b"/>
+  <circle cx="32" cy="30" r="28" fill="#e8866f"/>
+  <ellipse cx="23" cy="18" rx="10" ry="6" fill="#f7b09c" opacity=".8"/>
+  <text x="32" y="43" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="800" fill="#fffdf8">C</text>
+</svg>
