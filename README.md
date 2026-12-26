@@ -54,19 +54,21 @@ The repository root is the `claymaker` project:
 
 ## 1. Push the code to GitHub
 
-The project files are committed on the local `main` branch. Switch to it, create an empty repository at <https://github.com/bayuandikap/infographic>, then add the remote and push:
+The code is live in the public repository at <https://github.com/bayuandikap/infographic> (branch `main`). To push new changes from this project copy:
 
 ```bash
 git switch main
-git remote add origin https://github.com/bayuandikap/infographic.git
 git push -u origin main
+```
 
-# Option A: GitHub CLI (if you have not signed in yet)
+If `origin` is not set, add it first: `git remote add origin https://github.com/bayuandikap/infographic.git`. If Git asks for a login, use one of these:
+
+```bash
+# Option A: GitHub CLI
 gh auth login
 git push -u origin main
 
 # Option B: HTTPS with a personal access token
-git push -u origin main
 # Username: bayuandikap
 # Password: paste a personal access token (classic scope: repo)
 ```
@@ -291,9 +293,10 @@ What changed from the original brief:
 ## 8. Verification status and limits
 
 - **Verified locally:** mock mode produces correct 1080×1350 and 1080×1920 PNGs; the JSON path works; tests pass without network or GPU; caching with a fake generator is tested; the notebook's mock cells run and call the download step in a local harness.
+- **Verified live (2026-12-26):** the code is pushed to <https://github.com/bayuandikap/infographic>. The repository, `claymaker.ipynb` (11 cells), `README.md`, `requirements.txt`, `LICENSE`, and both sample PNGs return HTTP 200, and the one-click Colab link returns HTTP 200.
 - **Verified live (2026-12-26):** the project page at <https://claymaker-project-page-lji4nd.freebuff.site> serves the page, fonts, sample PNGs, and a 404 for missing paths. It renders with no console errors and no horizontal overflow at 1440 px and 390 px.
 - **Not verified locally:** a real Z-Image-Turbo or FLUX.2 klein run on a Colab T4, a real Gemini API call with your key, and the Colab download in Google Colab. This development shell has no GPU and no Gemini key. The code handles OOM, black images, and fallback, but you must press Run all in Colab once to confirm the real path.
-- **Colab link:** the repo must be public for the one-click link. If it is private, add `GH_TOKEN` and open the notebook another way.
+- **Colab link:** the repo is public, so the one-click link works. If you make it private later, add `GH_TOKEN` and open the notebook another way.
 
 ## 9. Troubleshooting
 
